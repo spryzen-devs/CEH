@@ -1,0 +1,25 @@
+.role-heading {
+  font-size: clamp(3rem, 6vw, 4.5rem);
+  font-weight: 900;
+  text-transform: uppercase;
+  background: linear-gradient(to bottom, #ffffff 60%, #cbd5e1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 20px rgba(255, 255, 255, 0.4));
+  line-height: 1.1;
+}
+
+.role-card {
+  width: 340px;
+  padding: 3.5rem 2rem;
+  background: rgba(10, 10, 15, 0.75); 
+  backdrop-filter: blur(20px);
+  border-radius: 28px;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  transition: all 0.4s ease;
+}
+
+.role-card h2 { font-size: 2.25rem; font-weight: 800; margin-bottom: 0.5rem; }
+.admin-card h2 { color: #c4b5fd; text-shadow: 0 0 15px rgba(167, 139, 250, 0.5); }
+.student-card h2 { color: #67e8f9; text-shadow: 0 0 15px rgba(34, 211, 238, 0.5); }
+.role-card p { color: #e2e8f0; font-size: 1.1rem; opacity: 0.8; }
